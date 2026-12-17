@@ -38,6 +38,7 @@ For my full (and timely) publication list, please refer to my Google scholar <a 
 
 # 🔥 News
 <span class='anchor' id='-news'></span>
+- *2026.12* : &nbsp; 🎉 Our paper entitled "From Aggregation to Imagination: Latent World Modeling for Multimodal Federated Learning" has been accepted by ICLR2027！
 - *2026.12* : &nbsp; 🎉 Our paper entitled "RACE: Reliability-Aware Clinical Evidence Collaboration for Longitudinal Radiology Report Generation" has been accepted by AAAI2027！
 - *2026.12* : &nbsp; 🎉 Our paper entitled "Flow Modeling in Latent Residual Space for Unsupervised Anomaly Detection" has been accepted by AAAI2027！
 - *2026.11* : &nbsp; 🎉 Our paper entitled "Disease Progression-aware and Visual-Focused Longitudinal Radiology Report Generation" has been accepted by IEEE TMM！
